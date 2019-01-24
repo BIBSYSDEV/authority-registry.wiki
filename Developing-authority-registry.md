@@ -14,10 +14,12 @@ To build the project, run
 
 ## Initial setup
 
-The application is built using the following tools:
+The application is built using the following languages:
 
  * Java
  * Javascript
+
+The stylesheet expectations (found in ```config/```) for these languages are encoded in checkstyle and pmd and builds will fail if these tests do not pass.
 
 The application has the following dependencies:
  
@@ -25,12 +27,7 @@ The application has the following dependencies:
  * NodeJS
  * NPM
 
-Running the command
-
- ```
-    ./gradlew setupDev
- ```
-Will check and report on / set up the local development environment.
+Running the command ```./gradlew setupDev``` will check and report on *or* set up the local development environment. Adding the flag "--upgrade" will also upgrade the environment to the relevant versions.
 
 ## Build the project
 
